@@ -1,0 +1,6 @@
+{
+  "name": "QR Serve - Premium QR Menu SaaS",
+  "description": "A comprehensive, premium, mobile-first QR menu SaaS platform supporting restaurant customers, dashboard, and a super admin console with animations and glassmorphism.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
